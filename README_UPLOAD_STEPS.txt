@@ -1,23 +1,19 @@
-BUTCHER SPICE MEAT SHOP AJMAN — 19-PAGE SEO WEBSITE PACKAGE
-============================================================
+BUTCHER SPICE MEAT SHOP AJMAN — 27-PAGE SEO & ADSENSE WEBSITE PACKAGE (V2)
+==========================================================================
 
-SIMPLE 3-STEP GITHUB UPLOAD & LIVE CHECKLIST:
+WHAT'S NEW IN V2 (ALL 10 SEARCH CONSOLE KEYWORDS TARGETED):
+- 6 new human-written 1,000–1,450 word articles inside /guides/ (5 English + 1 Arabic RTL):
+  1. /guides/halal-butcher-guide-choosing-quality-butchers-meat (halal butcher, halal butchers, butchers meat)
+  2. /guides/online-butcher-shop-guide-ordering-fresh-halal-meat (online butcher, online butchers shop)
+  3. /guides/butcher-shop-near-me-open-now-local-guide (butcher shop near me open now, near by butcher shop)
+  4. /guides/halal-chicken-shop-near-me-fresh-poultry-guide (halal chicken shop near me)
+  5. /guides/halal-sausage-near-me-buying-and-cooking-guide (halal sausage near me)
+  6. /guides/jazar-halal-qareeb-minni-ajman (جزار حلال قريب مني - Arabic RTL)
+- 2 AdSense-required trust pages: /privacy-policy and /terms (linked across every page footer)
+- 6 new crisp WebP infographics inside /images/
+- Updated guides/index.html (all 13 guides) & updated sitemap.xml (all 27 clean URLs)
 
-STEP 1 — UNZIP THIS FOLDER ON YOUR COMPUTER
-- Extract all files so you see: index.html, beef.html, mutton.html, chicken.html,
-  bbq-specials.html, offal-specialty.html, bulk-catering.html, delivery-areas.html,
-  about-us.html, faq.html, contact.html, style.css, script.js, sitemap.xml,
-  robots.txt, vercel.json, plus the two folders: /guides/ and /images/.
-- IMPORTANT: Do NOT delete your existing 'google0c201f76cc0c394e.html' file on GitHub!
-
-STEP 2 — UPLOAD TO GITHUB (ButcherSpiceMeatShopAjman repo)
-- Open https://github.com/ahmedlaptopfaizan-max/ButcherSpiceMeatShopAjman
-- Click 'Add file' -> 'Upload files'
-- Drag & drop ALL unzipped files AND BOTH folders ('guides' and 'images') together into the upload box.
-- Click 'Commit changes'. Vercel automatically builds and goes live in ~30-60 seconds!
-
-STEP 3 — SUBMIT UPDATED SITEMAP IN GOOGLE SEARCH CONSOLE
-- Verify live pages at https://butcherspice.vercel.app/ (and /beef, /mutton, /guides).
-- Open Google Search Console -> Sitemaps -> submit: https://butcherspice.vercel.app/sitemap.xml
-- Optional: Remove or redirect the duplicate Vercel URL ('butcher-spice-meat-shop-ajman.vercel.app')
-  inside Vercel Project Settings -> Domains so Google indexes only one clean domain.
+SIMPLE 3-STEP GITHUB UPLOAD:
+1. Unzip this folder on your computer. (Keep your existing 'google0c201f76cc0c394e.html' untouched on GitHub!)
+2. Open GitHub repo ButcherSpiceMeatShopAjman -> Add file -> Upload files -> drag ALL files + 'guides' and 'images' folders -> Commit changes.
+3. Verify live URLs on https://butcherspice.vercel.app/guides and re-submit https://butcherspice.vercel.app/sitemap.xml in Google Search Console.

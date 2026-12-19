@@ -445,3 +445,44 @@ input:focus, select:focus, textarea:focus { outline: none; border-color: var(--p
   cursor: pointer;
 }
 .filter-btn.active { background: var(--primary); color: #FFFFFF; border-color: var(--primary); }
+
+
+/* Long-Form SEO & AdSense-Friendly Editorial Enhancements */
+.article-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  font-size: 0.88rem;
+  color: #F3E5D8;
+  margin-top: 0.9rem;
+}
+.toc-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--primary);
+  border-radius: 12px;
+  padding: 1.15rem 1.35rem;
+  margin: 1.5rem 0 2rem;
+}
+.toc-box strong { display: block; margin-bottom: 0.5rem; font-family: Georgia, serif; font-size: 1.05rem; }
+.toc-box ol, .toc-box ul { margin: 0; padding-inline-start: 1.25rem; }
+.toc-box li { margin-bottom: 0.35rem; font-size: 0.94rem; }
+.article-wrap h2 { margin-top: 2.15rem; padding-top: 0.35rem; border-top: 1px solid #ECE3D8; }
+.article-wrap h3 { margin-top: 1.35rem; color: var(--primary-dark); }
+.article-wrap ul, .article-wrap ol { padding-inline-start: 1.35rem; margin-bottom: 1.15rem; }
+.article-wrap li { margin-bottom: 0.45rem; }
+.key-takeaway {
+  background: #F0FDF4;
+  border: 1px solid #BBF7D0;
+  border-left: 4px solid #15803D;
+  border-radius: 12px;
+  padding: 1.05rem 1.25rem;
+  margin: 1.4rem 0;
+}
+.rtl-page { direction: rtl; text-align: right; font-family: "Segoe UI", Tahoma, Arial, sans-serif; }
+.rtl-page h1, .rtl-page h2, .rtl-page h3, .rtl-page h4 { font-family: "Segoe UI", Tahoma, Arial, sans-serif; }
+.rtl-page .callout { border-left: 0; border-right: 4px solid var(--accent); border-radius: 12px 0 0 12px; }
+.rtl-page .toc-box { border-left: 1px solid var(--border); border-right: 4px solid var(--primary); }
+.rtl-page .key-takeaway { border-left: 1px solid #BBF7D0; border-right: 4px solid #15803D; }
+.rtl-page th, .rtl-page td { text-align: right; }
+.rtl-page .faq-q { text-align: right; }
