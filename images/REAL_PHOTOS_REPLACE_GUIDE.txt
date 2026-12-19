@@ -1,0 +1,11 @@
+HOW TO UPGRADE WITH REAL SHOP PHOTOS (OPTIONAL — SITE WORKS IMMEDIATELY AS-IS)
+=============================================================================
+1. Right now, your site uses crisp, ultra-fast SVG infographics & og-cover.png so every page loads in milliseconds with zero broken images.
+2. Whenever you take real mobile photos of your shop, cuts, and packaging:
+   - Compress them to WebP (50 KB - 150 KB each) using squoosh.app or tinypng.com.
+   - Upload them into this /images/ folder with descriptive names such as:
+       fresh-beef-curry-cut-ajman.webp
+       fresh-mutton-karahi-cut-ajman.webp
+       fresh-chicken-cuts-ajman.webp
+       butcher-spice-shop-counter-ajman.webp
+   - Then replace the <img src="/images/..."> path on the matching HTML page (keep the alt text, width, height, and loading="lazy").
